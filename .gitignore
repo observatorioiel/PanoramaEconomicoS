@@ -1,0 +1,21 @@
+# Credenciais / configuração local - NUNCA subir
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build / dist do PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
